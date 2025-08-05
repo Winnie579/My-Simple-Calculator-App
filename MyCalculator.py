@@ -1,0 +1,32 @@
+# Basic Calculator Program with Loop
+
+while True:
+    # Get user inputs
+    num1 = float(input("Enter the first number: "))
+    num2 = float(input("Enter the second number: "))
+    operation = input("Enter the operation (+, -, *, /): ")
+
+    # Perform the selected operation
+    if operation == '+':
+        result = num1 + num2
+        print(f"{num1} + {num2} = {result}")
+    elif operation == '-':
+        result = num1 - num2
+        print(f"{num1} - {num2} = {result}")
+    elif operation == '*':
+        result = num1 * num2
+        print(f"{num1} * {num2} = {result}")
+    elif operation == '/':
+        if num2 != 0:
+            result = num1 / num2
+            print(f"{num1} / {num2} = {result}")
+        else:
+            print("Error: Division by zero is not allowed.")
+    else:
+        print("Invalid operation. Please enter +, -, *, or /.")
+
+    # Ask if the user wants to perform another calculation
+    again = input("Do you want to perform another calculation? (yes/no): ").lower()
+    if again != 'yes':
+        print("Goodbye!")
+        break
